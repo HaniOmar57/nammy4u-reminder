@@ -1,0 +1,4 @@
+node_modules/
+.nammy4u/
+.DS_Store
+*.zip

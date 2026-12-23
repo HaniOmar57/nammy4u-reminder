@@ -1,0 +1,769 @@
+{
+ "night": {
+  "ar": "ليلي أزرق وذهبي",
+  "mood": "ليل، سكينة، قيام",
+  "sky": [
+   "#050918",
+   "#0c1736",
+   "#1a2a5c"
+  ],
+  "glow": "#3d5bd6",
+  "line": "#c9a54a",
+  "text": "#f5f0e4",
+  "gold": "#ecc767",
+  "soft": "#9fb2f0",
+  "deep": "#03060f"
+ },
+ "dawn": {
+  "ar": "فجر بنفسجي وخوخي",
+  "mood": "أمل، فرج، بداية",
+  "sky": [
+   "#140b2b",
+   "#55295a",
+   "#e08a68"
+  ],
+  "glow": "#ffad78",
+  "line": "#ffd7a3",
+  "text": "#fff7ee",
+  "gold": "#ffd26e",
+  "soft": "#ffc3a6",
+  "deep": "#0d0619"
+ },
+ "emerald": {
+  "ar": "أخضر زمردي وذهبي",
+  "mood": "حديث، آية، وقار",
+  "sky": [
+   "#01130f",
+   "#04352d",
+   "#0a5a4b"
+  ],
+  "glow": "#2fc29c",
+  "line": "#d6b45d",
+  "text": "#eef9f4",
+  "gold": "#ecc969",
+  "soft": "#8fe8cf",
+  "deep": "#010a08"
+ },
+ "sand": {
+  "ar": "رملي دافي",
+  "mood": "نصيحة، نهار، دفء",
+  "sky": [
+   "#1f130a",
+   "#5d3a1e",
+   "#c38b55"
+  ],
+  "glow": "#ffcd86",
+  "line": "#f4ddb2",
+  "text": "#fff9ef",
+  "gold": "#ffe28c",
+  "soft": "#ffdcae",
+  "deep": "#120a04"
+ },
+ "ramadan": {
+  "ar": "رمضاني بنفسجي وذهبي",
+  "mood": "رمضان، فوانيس، سحور",
+  "sky": [
+   "#12051f",
+   "#2e0f4a",
+   "#4f1f73"
+  ],
+  "glow": "#a35cff",
+  "line": "#e7c066",
+  "text": "#fbf3ff",
+  "gold": "#f5cf63",
+  "soft": "#d3b2ff",
+  "deep": "#08020f"
+ },
+ "eid": {
+  "ar": "عيد فيروزي ووردي",
+  "mood": "فرحة، عيد، تهنئة",
+  "sky": [
+   "#06202a",
+   "#0d4a5a",
+   "#1f8a8f"
+  ],
+  "glow": "#ff9ec4",
+  "line": "#ffe3a3",
+  "text": "#fffaf3",
+  "gold": "#ffd86b",
+  "soft": "#9ff0ea",
+  "deep": "#03141a"
+ },
+ "hajj": {
+  "ar": "حج أبيض ورملي",
+  "mood": "حج، إحرام، عرفة",
+  "sky": [
+   "#2a2418",
+   "#6e6046",
+   "#c9b88f"
+  ],
+  "glow": "#fff1c8",
+  "line": "#fff4d6",
+  "text": "#fffdf7",
+  "gold": "#ffe7a0",
+  "soft": "#f2e6c8",
+  "deep": "#16120a"
+ },
+ "kaaba": {
+  "ar": "أسود وذهبي",
+  "mood": "هيبة، الكعبة، عظمة",
+  "sky": [
+   "#020202",
+   "#0d0b08",
+   "#1c1710"
+  ],
+  "glow": "#c99a3a",
+  "line": "#d9b25a",
+  "text": "#f7f1e3",
+  "gold": "#f0c75e",
+  "soft": "#bfae8a",
+  "deep": "#000000"
+ },
+ "madinah": {
+  "ar": "أخضر نبوي وفضي",
+  "mood": "مدينة، محبة، صلاة على النبي",
+  "sky": [
+   "#03160c",
+   "#0a3b22",
+   "#14613a"
+  ],
+  "glow": "#5fd38c",
+  "line": "#e2e6e3",
+  "text": "#f4fbf6",
+  "gold": "#f2d77a",
+  "soft": "#b6eccb",
+  "deep": "#020c06"
+ },
+ "aqsa": {
+  "ar": "قبة ذهبية وأزرق",
+  "mood": "الأقصى، صبر، أرض مباركة",
+  "sky": [
+   "#081426",
+   "#123a66",
+   "#2b6aa3"
+  ],
+  "glow": "#ffcc55",
+  "line": "#ffd978",
+  "text": "#f6faff",
+  "gold": "#ffd34d",
+  "soft": "#9cc8f2",
+  "deep": "#040b16"
+ },
+ "qadr": {
+  "ar": "ليلة القدر نيلي ساطع",
+  "mood": "ليلة القدر، نور، سلام",
+  "sky": [
+   "#030420",
+   "#141a5c",
+   "#3a3fa3"
+  ],
+  "glow": "#b8c4ff",
+  "line": "#ffe9a8",
+  "text": "#ffffff",
+  "gold": "#ffe9a0",
+  "soft": "#c9d2ff",
+  "deep": "#020214"
+ },
+ "jumuah": {
+  "ar": "جمعة ذهبي ناعم",
+  "mood": "الجمعة، كهف، صلاة",
+  "sky": [
+   "#1a1405",
+   "#4a3a10",
+   "#8c6e22"
+  ],
+  "glow": "#ffe08a",
+  "line": "#fff0c2",
+  "text": "#fffbef",
+  "gold": "#ffe9a6",
+  "soft": "#ffe7b0",
+  "deep": "#0e0a02"
+ },
+ "midnight": {
+  "ar": "منتصف الليل حبري",
+  "mood": "تهجد، خلوة، هدوء",
+  "sky": [
+   "#020308",
+   "#070b18",
+   "#0f1630"
+  ],
+  "glow": "#2a3d7a",
+  "line": "#7f8fb8",
+  "text": "#e9edf7",
+  "gold": "#d8c07a",
+  "soft": "#7d8fc2",
+  "deep": "#000104"
+ },
+ "suhoor": {
+  "ar": "سحور أزرق بارد",
+  "mood": "سحر، استغفار، آخر الليل",
+  "sky": [
+   "#04101f",
+   "#0b2848",
+   "#1d4f7a"
+  ],
+  "glow": "#79b6ff",
+  "line": "#bcd7ff",
+  "text": "#f1f7ff",
+  "gold": "#f6d98a",
+  "soft": "#a9cbff",
+  "deep": "#020812"
+ },
+ "sunset": {
+  "ar": "غروب برتقالي",
+  "mood": "مغرب، نهاية يوم، أذكار المساء",
+  "sky": [
+   "#1a0a14",
+   "#6a2236",
+   "#e0663a"
+  ],
+  "glow": "#ff8a3d",
+  "line": "#ffc98a",
+  "text": "#fff4ea",
+  "gold": "#ffc94d",
+  "soft": "#ffb08a",
+  "deep": "#10050b"
+ },
+ "sunrise": {
+  "ar": "شروق أصفر",
+  "mood": "صباح، أذكار الصباح، نشاط",
+  "sky": [
+   "#2a1d3a",
+   "#c06a5a",
+   "#ffc874"
+  ],
+  "glow": "#ffe08a",
+  "line": "#fff0c8",
+  "text": "#fffcf4",
+  "gold": "#ffe066",
+  "soft": "#ffd9b0",
+  "deep": "#1a1024"
+ },
+ "noon": {
+  "ar": "ظهر سماوي",
+  "mood": "نهار، وضوح، عمل",
+  "sky": [
+   "#0a2a4a",
+   "#1f5f94",
+   "#5aa2d6"
+  ],
+  "glow": "#ffffff",
+  "line": "#e6f3ff",
+  "text": "#ffffff",
+  "gold": "#ffe27a",
+  "soft": "#cfe8ff",
+  "deep": "#061a2e"
+ },
+ "rain": {
+  "ar": "مطر رمادي أزرق",
+  "mood": "مطر، دعاء، رحمة",
+  "sky": [
+   "#0b1218",
+   "#1c2c38",
+   "#38505f"
+  ],
+  "glow": "#8fb3c9",
+  "line": "#b8cbd6",
+  "text": "#f2f6f8",
+  "gold": "#e8cf8a",
+  "soft": "#a9c2d1",
+  "deep": "#05090c"
+ },
+ "storm": {
+  "ar": "عاصفة داكنة",
+  "mood": "ابتلاء، خوف، صبر",
+  "sky": [
+   "#06070a",
+   "#14181f",
+   "#262c38"
+  ],
+  "glow": "#6d7f9e",
+  "line": "#8e9bb3",
+  "text": "#eef1f6",
+  "gold": "#e6c46a",
+  "soft": "#9aa8c2",
+  "deep": "#020304"
+ },
+ "snowy": {
+  "ar": "ثلجي أبيض مزرق",
+  "mood": "صفاء، طهارة، نقاء",
+  "sky": [
+   "#1a2433",
+   "#43566e",
+   "#8fa6bf"
+  ],
+  "glow": "#e8f2ff",
+  "line": "#f2f7ff",
+  "text": "#ffffff",
+  "gold": "#ffe3a1",
+  "soft": "#e1ecfa",
+  "deep": "#0e1520"
+ },
+ "forest": {
+  "ar": "غابة خضراء داكنة",
+  "mood": "تأمل، خلق الله، طبيعة",
+  "sky": [
+   "#030d06",
+   "#0b2614",
+   "#1d4a26"
+  ],
+  "glow": "#7bd389",
+  "line": "#c8e6a0",
+  "text": "#f1faef",
+  "gold": "#e8d27a",
+  "soft": "#a9e0b0",
+  "deep": "#010703"
+ },
+ "olive": {
+  "ar": "زيتوني هادي",
+  "mood": "بركة، أرض، زيتون",
+  "sky": [
+   "#141508",
+   "#363a17",
+   "#62682c"
+  ],
+  "glow": "#c9d27a",
+  "line": "#e5e3b0",
+  "text": "#fbfaf0",
+  "gold": "#f1dc7c",
+  "soft": "#d9dca6",
+  "deep": "#0a0b03"
+ },
+ "garden": {
+  "ar": "جنة خضراء وذهبية",
+  "mood": "الجنة، نعيم، بشرى",
+  "sky": [
+   "#02140e",
+   "#0c3d2a",
+   "#2a7a4e"
+  ],
+  "glow": "#ffe59a",
+  "line": "#f6e6a8",
+  "text": "#fbfff6",
+  "gold": "#ffe07a",
+  "soft": "#bff0c9",
+  "deep": "#010b07"
+ },
+ "ocean": {
+  "ar": "محيط أزرق عميق",
+  "mood": "رزق، سعة، عظمة الخلق",
+  "sky": [
+   "#020b18",
+   "#06274a",
+   "#0d4f80"
+  ],
+  "glow": "#3fb6ff",
+  "line": "#a8dcff",
+  "text": "#f0f9ff",
+  "gold": "#f6d97a",
+  "soft": "#8fd0ff",
+  "deep": "#01060e"
+ },
+ "turquoise": {
+  "ar": "فيروزي",
+  "mood": "انشراح، هدوء، راحة",
+  "sky": [
+   "#021a1c",
+   "#064a4f",
+   "#0f8a8a"
+  ],
+  "glow": "#5ff2e0",
+  "line": "#c8fff4",
+  "text": "#f2fffd",
+  "gold": "#ffe08a",
+  "soft": "#a6f5ea",
+  "deep": "#010e10"
+ },
+ "royal": {
+  "ar": "ملكي أزرق وذهبي",
+  "mood": "أسماء الله، عظمة، جلال",
+  "sky": [
+   "#030620",
+   "#0b1a5e",
+   "#1d3aa3"
+  ],
+  "glow": "#ffcf5a",
+  "line": "#ffd978",
+  "text": "#fffaf0",
+  "gold": "#ffcf40",
+  "soft": "#a9bcff",
+  "deep": "#010314"
+ },
+ "crimson": {
+  "ar": "عنابي وذهبي",
+  "mood": "قوة، عزيمة، جهاد النفس",
+  "sky": [
+   "#14030a",
+   "#3d0a1c",
+   "#6e1430"
+  ],
+  "glow": "#ff6f7f",
+  "line": "#f3c27a",
+  "text": "#fff4f2",
+  "gold": "#ffcc66",
+  "soft": "#ffb3bd",
+  "deep": "#0a0105"
+ },
+ "rose": {
+  "ar": "وردي ناعم",
+  "mood": "رحمة، بر، أم",
+  "sky": [
+   "#1f0b16",
+   "#5a2342",
+   "#b05e86"
+  ],
+  "glow": "#ffb3d1",
+  "line": "#ffe0ec",
+  "text": "#fff7fa",
+  "gold": "#ffd98a",
+  "soft": "#ffcfe2",
+  "deep": "#12050c"
+ },
+ "lavender": {
+  "ar": "لافندر",
+  "mood": "طمأنينة، سكينة، نوم",
+  "sky": [
+   "#120f24",
+   "#3a3166",
+   "#7a6bb0"
+  ],
+  "glow": "#cbbcff",
+  "line": "#e9e2ff",
+  "text": "#fbf9ff",
+  "gold": "#ffe4a0",
+  "soft": "#d8ccff",
+  "deep": "#090716"
+ },
+ "amber": {
+  "ar": "كهرماني",
+  "mood": "شكر، نعمة، دفء البيت",
+  "sky": [
+   "#1a0d02",
+   "#5a2e06",
+   "#a85a10"
+  ],
+  "glow": "#ffb347",
+  "line": "#ffd9a0",
+  "text": "#fff7ec",
+  "gold": "#ffcf55",
+  "soft": "#ffd1a0",
+  "deep": "#0e0601"
+ },
+ "copper": {
+  "ar": "نحاسي",
+  "mood": "تاريخ، عبرة، قصص",
+  "sky": [
+   "#140a06",
+   "#3e2014",
+   "#7a4128"
+  ],
+  "glow": "#e08a5a",
+  "line": "#f0c4a0",
+  "text": "#fff5ee",
+  "gold": "#f6c27a",
+  "soft": "#eab89a",
+  "deep": "#0b0503"
+ },
+ "pearl": {
+  "ar": "لؤلؤي فاتح",
+  "mood": "نقاء، بساطة، هدوء نهاري",
+  "sky": [
+   "#f4efe6",
+   "#ece3d4",
+   "#ddd0bb"
+  ],
+  "glow": "#ffffff",
+  "line": "#b89a5e",
+  "text": "#2a2118",
+  "gold": "#a8781c",
+  "soft": "#8a7a62",
+  "deep": "#efe7da"
+ },
+ "ivory": {
+  "ar": "عاجي وأخضر",
+  "mood": "مصحف، علم، قراءة",
+  "sky": [
+   "#f6f1e4",
+   "#efe6cf",
+   "#e2d5b4"
+  ],
+  "glow": "#fffdf4",
+  "line": "#3f6b4f",
+  "text": "#1d2a22",
+  "gold": "#2f7a4f",
+  "soft": "#6b7d70",
+  "deep": "#f1e9d6"
+ },
+ "paper": {
+  "ar": "ورقي قديم",
+  "mood": "مخطوط، حكمة، أثر",
+  "sky": [
+   "#efe2c6",
+   "#e2cfa5",
+   "#cdb37f"
+  ],
+  "glow": "#fff6dc",
+  "line": "#7a5a2a",
+  "text": "#2b1d0c",
+  "gold": "#8a4f10",
+  "soft": "#7a6a4e",
+  "deep": "#e8d8b4"
+ },
+ "mint": {
+  "ar": "نعناعي فاتح",
+  "mood": "انتعاش، بداية، أمل",
+  "sky": [
+   "#e9f7f1",
+   "#d3efe3",
+   "#b5e2cf"
+  ],
+  "glow": "#ffffff",
+  "line": "#2f8a6a",
+  "text": "#13392c",
+  "gold": "#1f7a58",
+  "soft": "#4f7a6a",
+  "deep": "#e3f4ec"
+ },
+ "sky": {
+  "ar": "سماوي فاتح",
+  "mood": "تفاؤل، صفاء، رجاء",
+  "sky": [
+   "#eaf4ff",
+   "#cfe4fb",
+   "#a9cff5"
+  ],
+  "glow": "#ffffff",
+  "line": "#2f6aa8",
+  "text": "#10263f",
+  "gold": "#b07a12",
+  "soft": "#4a6a8f",
+  "deep": "#e2eefb"
+ },
+ "marble": {
+  "ar": "رخامي أبيض ورمادي",
+  "mood": "مسجد، فخامة، هدوء",
+  "sky": [
+   "#f2f2f0",
+   "#e0dfdb",
+   "#c9c7c1"
+  ],
+  "glow": "#ffffff",
+  "line": "#8a7a52",
+  "text": "#1f1f1f",
+  "gold": "#9a7420",
+  "soft": "#6e6e6a",
+  "deep": "#ecebe7"
+ },
+ "charcoal": {
+  "ar": "فحمي وأبيض",
+  "mood": "جدية، موعظة، تذكير بالموت",
+  "sky": [
+   "#0c0c0d",
+   "#1b1c1f",
+   "#2c2e33"
+  ],
+  "glow": "#8a8f99",
+  "line": "#b8bcc4",
+  "text": "#f4f4f5",
+  "gold": "#e2c470",
+  "soft": "#a5aab3",
+  "deep": "#050506"
+ },
+ "slate": {
+  "ar": "رصاصي أزرق",
+  "mood": "تفكر، هدوء، حكمة",
+  "sky": [
+   "#0d131a",
+   "#1f2b38",
+   "#3a4b5e"
+  ],
+  "glow": "#8aa6c4",
+  "line": "#c2d2e2",
+  "text": "#f2f6fa",
+  "gold": "#e8cd86",
+  "soft": "#a9bdd1",
+  "deep": "#060a0e"
+ },
+ "desert": {
+  "ar": "صحراء ليلية",
+  "mood": "سفر، غربة، توكل",
+  "sky": [
+   "#0a0a14",
+   "#2a2032",
+   "#6a4630"
+  ],
+  "glow": "#d9925a",
+  "line": "#e6c08a",
+  "text": "#fff6ea",
+  "gold": "#f2c060",
+  "soft": "#d8b494",
+  "deep": "#05050a"
+ },
+ "andalus": {
+  "ar": "أندلسي تركوازي وطيني",
+  "mood": "حضارة، زخرفة، أمجاد",
+  "sky": [
+   "#0b1a1c",
+   "#1c4a4a",
+   "#a2583a"
+  ],
+  "glow": "#ffb27a",
+  "line": "#7fd6cf",
+  "text": "#fff8f0",
+  "gold": "#ffd27a",
+  "soft": "#a8e6df",
+  "deep": "#061010"
+ },
+ "ottoman": {
+  "ar": "عثماني أحمر وأزرق",
+  "mood": "زخرفة، مساجد، تاريخ",
+  "sky": [
+   "#0a0d24",
+   "#1a2266",
+   "#7a1a2a"
+  ],
+  "glow": "#ff8a6a",
+  "line": "#7fb2ff",
+  "text": "#fff8f2",
+  "gold": "#ffd36b",
+  "soft": "#b8ccff",
+  "deep": "#050616"
+ },
+ "persian": {
+  "ar": "فارسي لازوردي",
+  "mood": "قباب، بلاط، جمال",
+  "sky": [
+   "#020d2a",
+   "#0a2e78",
+   "#1e63b8"
+  ],
+  "glow": "#5fd2ff",
+  "line": "#f2d27a",
+  "text": "#f6fbff",
+  "gold": "#ffd85e",
+  "soft": "#9fd7ff",
+  "deep": "#01071a"
+ },
+ "maghreb": {
+  "ar": "مغربي أخضر وطيني",
+  "mood": "زليج، أبواب، بيوت",
+  "sky": [
+   "#06140e",
+   "#164a34",
+   "#9a4a2a"
+  ],
+  "glow": "#ffa86a",
+  "line": "#ffe0a8",
+  "text": "#fff7ee",
+  "gold": "#ffcf6a",
+  "soft": "#b6e6c9",
+  "deep": "#030a07"
+ },
+ "gold": {
+  "ar": "ذهبي كامل",
+  "mood": "فخامة، مناسبة، تهنئة",
+  "sky": [
+   "#140d02",
+   "#3d2a06",
+   "#7a560c"
+  ],
+  "glow": "#ffd76a",
+  "line": "#ffe7a6",
+  "text": "#fffbee",
+  "gold": "#fff0b0",
+  "soft": "#ffe2a0",
+  "deep": "#0a0601"
+ },
+ "silver": {
+  "ar": "فضي",
+  "mood": "صفاء، قمر، رقي",
+  "sky": [
+   "#0a0c10",
+   "#262b33",
+   "#59616e"
+  ],
+  "glow": "#e6ecf5",
+  "line": "#d9dfe8",
+  "text": "#ffffff",
+  "gold": "#e8eef8",
+  "soft": "#c7ceda",
+  "deep": "#050608"
+ },
+ "aurora": {
+  "ar": "شفق قطبي",
+  "mood": "آيات كونية، إعجاز، تفكر",
+  "sky": [
+   "#020a14",
+   "#063a3a",
+   "#3a1a66"
+  ],
+  "glow": "#5fffb0",
+  "line": "#b0ffe0",
+  "text": "#f2fff9",
+  "gold": "#e6ff8a",
+  "soft": "#a0f5d8",
+  "deep": "#01050a"
+ },
+ "galaxy": {
+  "ar": "مجرّة",
+  "mood": "الكون، السماوات، خلق",
+  "sky": [
+   "#05020f",
+   "#1a0a3a",
+   "#3a1060"
+  ],
+  "glow": "#c86cff",
+  "line": "#e0c8ff",
+  "text": "#fbf7ff",
+  "gold": "#ffd98a",
+  "soft": "#d6b8ff",
+  "deep": "#020008"
+ },
+ "ember": {
+  "ar": "جمر",
+  "mood": "تحذير، نار، خوف من الله",
+  "sky": [
+   "#0a0302",
+   "#2a0a04",
+   "#5a1a06"
+  ],
+  "glow": "#ff5a1f",
+  "line": "#ffa060",
+  "text": "#fff1e8",
+  "gold": "#ffb347",
+  "soft": "#ff9a70",
+  "deep": "#050101"
+ },
+ "teal": {
+  "ar": "أزرق مخضر عميق",
+  "mood": "ثبات، يقين، توازن",
+  "sky": [
+   "#021212",
+   "#073838",
+   "#0f5e5e"
+  ],
+  "glow": "#3fd6c8",
+  "line": "#d9c27a",
+  "text": "#effcfa",
+  "gold": "#f0cf6e",
+  "soft": "#9ee6dd",
+  "deep": "#010909"
+ },
+ "story": {
+  "ar": "رسم دافي فاتح (ستايل القصص)",
+  "mood": "قصة، أحاديث بأرقام، أطفال وعائلة، نهار",
+  "sky": [
+   "#f6eedd",
+   "#efe3c9",
+   "#e4d0ac"
+  ],
+  "glow": "#fffaf0",
+  "line": "#b49a72",
+  "text": "#2c4a3c",
+  "gold": "#c08a2a",
+  "soft": "#8a7258",
+  "deep": "#e9dcc0",
+  "accent": "#b5532f",
+  "floor": "#dcc39c"
+ }
+}

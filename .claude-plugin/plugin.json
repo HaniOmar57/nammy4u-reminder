@@ -1,0 +1,9 @@
+{
+  "name": "nammy4u-reminder",
+  "version": "1.14.1",
+  "description": "Turns a voice recording and its text into a vertical Islamic reminder video with Arabic motion graphics. Checks every verse and hadith against its source before rendering.",
+  "author": { "name": "nammy4u", "url": "https://www.nammy4u.com" },
+  "homepage": "https://www.nammy4u.com/ar/products/nammy4u-reminder-e2922b",
+  "repository": "https://github.com/HaniOmar57/nammy4u-reminder",
+  "keywords": ["arabic", "islamic", "video", "remotion", "motion-graphics", "reels", "shorts", "ramadan"]
+}

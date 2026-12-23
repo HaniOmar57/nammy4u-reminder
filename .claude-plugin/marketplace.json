@@ -1,0 +1,12 @@
+{
+  "name": "nammy4u",
+  "description": "Claude skills by nammy4u",
+  "owner": { "name": "nammy4u" },
+  "plugins": [
+    {
+      "name": "nammy4u-reminder",
+      "source": "./",
+      "description": "Vertical Islamic reminder videos with Arabic motion graphics, from your voice and text."
+    }
+  ]
+}
