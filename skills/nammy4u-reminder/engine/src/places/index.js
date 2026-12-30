@@ -1,0 +1,45 @@
+// © 2026 nammy4u · nammy4u-reminder · free to use, not to republish: see LICENSE.md (keep this line)
+// nammy4u-reminder: every place by its name in catalog.json: { C, inside }. inside: a room, where people stand near full size.
+import alley from "./alley.jsx";
+import bakery from "./bakery.jsx";
+import bedroom from "./bedroom.jsx";
+import camp from "./camp.jsx";
+import cave from "./cave.jsx";
+import cemetery from "./cemetery.jsx";
+import city from "./city.jsx";
+import classroom from "./classroom.jsx";
+import coast from "./coast.jsx";
+import courtyard from "./courtyard.jsx";
+import desertRoad from "./desert_road.jsx";
+import farm from "./farm.jsx";
+import hajjTents from "./hajj_tents.jsx";
+import haram from "./haram.jsx";
+import home from "./home.jsx";
+import hospital from "./hospital.jsx";
+import iftar from "./iftar.jsx";
+import kitchen from "./kitchen.jsx";
+import library from "./library.jsx";
+import madinah from "./madinah.jsx";
+import majlis from "./majlis.jsx";
+import mosqueHall from "./mosque_hall.jsx";
+import mosqueYard from "./mosque_yard.jsx";
+import mountainVillage from "./mountain_village.jsx";
+import nightRoad from "./night_road.jsx";
+import oasis from "./oasis.jsx";
+import office from "./office.jsx";
+import oldTown from "./old_town.jsx";
+import park from "./park.jsx";
+import plain from "./plain.jsx";
+import prison from "./prison.jsx";
+import rainyStreet from "./rainy_street.jsx";
+import river from "./river.jsx";
+import rooftop from "./rooftop.jsx";
+import ruins from "./ruins.jsx";
+import schoolYard from "./school_yard.jsx";
+import snowyTown from "./snowy_town.jsx";
+import souq from "./souq.jsx";
+import station from "./station.jsx";
+import street from "./street.jsx";
+import village from "./village.jsx";
+
+export const PLACES = { alley, bakery, bedroom, camp, cave, cemetery, city, classroom, coast, courtyard, desert_road: desertRoad, farm, hajj_tents: hajjTents, haram, home, hospital, iftar, kitchen, library, madinah, majlis, mosque_hall: mosqueHall, mosque_yard: mosqueYard, mountain_village: mountainVillage, night_road: nightRoad, oasis, office, old_town: oldTown, park, plain, prison, rainy_street: rainyStreet, river, rooftop, ruins, school_yard: schoolYard, snowy_town: snowyTown, souq, station, street, village };

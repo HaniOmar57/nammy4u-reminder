@@ -76,7 +76,7 @@ export const Progress = ({ t, total, T, source, signature, font, latin, light })
       {(source || signature) && (
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 18, direction: "rtl" }}>
           <span style={{ fontFamily: font, fontSize: 36, fontWeight: 700, color: T.soft, opacity: 0.9 }}>{source || ""}</span>
-          <span style={{ fontFamily: latin, fontSize: 30, letterSpacing: 3, color: T.soft, opacity: 0.75 }}>{signature || ""}</span>
+          <span style={{ direction: "ltr", unicodeBidi: "isolate", fontFamily: latin, fontSize: 30, letterSpacing: 3, color: T.soft, opacity: 0.75 }}>{signature || ""}</span>
         </div>
       )}
       <div style={{ position: "relative", height: 8, borderRadius: 4, background: light ? `${T.line}55` : `${T.soft}33` }}>

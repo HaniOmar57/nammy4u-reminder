@@ -4,12 +4,12 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { theme } from "./theme.js";
 import { Background } from "./Background.jsx";
-import { Motif } from "./motifs.jsx";
+import { Motif, sceneTheme } from "./motifs.jsx";
 
 export const Gallery = ({ items }) => {
   const f = useCurrentFrame();
   const it = items[Math.min(f, items.length - 1)];
-  const T = theme(it.theme);
+  const T = sceneTheme(theme(it.theme), it);
   return (
     <AbsoluteFill>
       <Background T={T} />

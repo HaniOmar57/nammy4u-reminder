@@ -11,7 +11,7 @@ A free Claude Code skill that turns a voice recording and its text into a vertic
 - **Input:** your voice recording, the text, and its source. With no recording or text yet, it suggests ideas from sourced hadith and verses and drafts the narration for you to record.
 - **Output:** a 1080×1920 MP4 (or 16:9 or 1:1), a cover image, and a description file with the full text and its source.
 - **Arabic first:** words appear one by one with the voice, right to left, with joined letters and harakat.
-- **Drawn in code:** 51 colour themes, 100 motifs, 41 places and 30 characters, built with Remotion and SVG.
+- **Drawn in code:** 51 colour themes, 111 motifs, 41 places and 30 characters with 61 movements, built with Remotion and SVG.
 
 ## How it handles religious text
 

@@ -20,7 +20,7 @@ const joins = (() => {
   return d;
 })();
 
-export const Background = ({ T, patternOpacity = 0.15 }) => {
+export const Background = ({ T, patternOpacity = 0.15, id = "n4u" }) => {
   const f = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const t = f / fps;
@@ -37,19 +37,19 @@ export const Background = ({ T, patternOpacity = 0.15 }) => {
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 70% 45% at 50% 34%, ${T.glow}66 0%, transparent 70%)`, opacity: 0.75 + 0.18 * Math.sin(t * 0.7) }} />
       <svg width={width} height={height} style={{ position: "absolute", inset: 0 }}>
         <defs>
-          <pattern id="n4u-lattice" width={TILE} height={TILE} patternUnits="userSpaceOnUse" patternTransform={`rotate(${(t * 0.9).toFixed(3)} ${width / 2} ${height / 2}) translate(${(t * 5).toFixed(2)} ${(-t * 3).toFixed(2)})`}>
+          <pattern id={id + "-lattice"} width={TILE} height={TILE} patternUnits="userSpaceOnUse" patternTransform={`rotate(${(t * 0.9).toFixed(3)} ${width / 2} ${height / 2}) translate(${(t * 5).toFixed(2)} ${(-t * 3).toFixed(2)})`}>
             <path d={tileStar} fill="none" stroke={T.line} strokeWidth="1.5" />
             <path d={cornerStars} fill="none" stroke={T.line} strokeWidth="1.2" />
             <path d={joins} fill="none" stroke={T.line} strokeWidth="1" />
           </pattern>
-          <radialGradient id="n4u-fade" cx="50%" cy="42%" r="62%">
+          <radialGradient id={id + "-fade"} cx="50%" cy="42%" r="62%">
             <stop offset="0" stopColor="#fff" stopOpacity="0.25" />
             <stop offset="0.55" stopColor="#fff" stopOpacity="1" />
             <stop offset="1" stopColor="#fff" stopOpacity="0.15" />
           </radialGradient>
-          <mask id="n4u-mask"><rect width={width} height={height} fill="url(#n4u-fade)" /></mask>
+          <mask id={id + "-mask"}><rect width={width} height={height} fill={`url(#${id}-fade)`} /></mask>
         </defs>
-        <rect width={width} height={height} fill="url(#n4u-lattice)" mask="url(#n4u-mask)" opacity={patternOpacity} />
+        <rect width={width} height={height} fill={`url(#${id}-lattice)`} mask={`url(#${id}-mask)`} opacity={patternOpacity} />
         {motes}
       </svg>
       <AbsoluteFill style={{ background: `radial-gradient(ellipse 85% 70% at 50% 45%, transparent 55%, ${T.deep}cc 100%)` }} />

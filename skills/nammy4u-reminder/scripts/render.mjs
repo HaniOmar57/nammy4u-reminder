@@ -50,6 +50,8 @@ const HOLY = /ﷺ|صلى الله عليه و ?سلم|صلّى الله عليه
 (P.scenes || []).forEach((s, i) => {
   if (Array.isArray(s.people) && s.people.length && HOLY.test(String(s.text || "").replace(/[\u064B-\u0652\u0670]/g, "")))
     problems.push(`scene ${i}: «${s.text}» names the Prophet ﷺ, a prophet, a companion or an angel, so it shows no people: set "people": [] and use a place or a motif such as green_dome, misbah, lanterns, rays`);
+  if (["hands", "rope", "fingerprint"].includes(s.motif) && HOLY.test(String(s.text || "").replace(/[\u064B-\u0652\u0670]/g, "")))
+    problems.push(`scene ${i}: «${s.text}» names the Prophet ﷺ, a prophet, a companion or an angel, and the motif «${s.motif}» shows hands: use green_dome, misbah, lanterns or rays`);
 });
 (P.scenes || []).forEach((s, i) => (Array.isArray(s.props) ? s.props : []).forEach((p, j) => { if (!(CAT.props || {})[p.what]) problems.push(`scene ${i} prop ${j}: unknown "${p.what}"`); }));
 // a verse or a hadith: every word on screen must be the fetched source's wording, and a hadith sahih or hasan (sources.mjs)
